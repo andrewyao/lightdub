@@ -1,0 +1,5 @@
+chatterbox-tts
+faster-whisper
+sounddevice
+# perth (Chatterbox watermarker) imports pkg_resources, removed in newer setuptools
+setuptools<81
